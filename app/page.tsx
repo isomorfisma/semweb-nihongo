@@ -1,65 +1,87 @@
-import Image from "next/image";
+"use client";
+
+import { useState } from "react";
 
 export default function Home() {
+  const [query, setQuery] = useState("");
+  const [result, setResult] = useState<any>(null);
+  const [loading, setLoading] = useState(false);
+
+  const handleSearch = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!query) return;
+
+    setLoading(true);
+    setResult(null);
+
+    try {
+      // Nanti ini bakal nembak ke API Route yang kita bikin di Fase 5
+      const res = await fetch("/api/search", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ prompt: query }),
+      });
+
+      const data = await res.json();
+      setResult(data);
+    } catch (error) {
+      console.error("Error fetching data:", error);
+      setResult({ error: "Gagal ngambil data dari server." });
+    } finally {
+      setLoading(false);
+    }
+  };
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <main className="min-h-screen bg-gray-50 flex flex-col items-center py-12 px-4">
+      <div className="max-w-2xl w-full space-y-8">
+        
+        {/* Header */}
+        <div className="text-center">
+          <h1 className="text-4xl font-bold text-gray-900 mb-2">Nihongo GraphRAG</h1>
+          <p className="text-gray-600">Sistem Pencarian Semantik Linguistik Jepang</p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+
+        {/* Search Bar */}
+        <form onSubmit={handleSearch} className="relative">
+          <input
+            type="text"
+            className="w-full p-4 pr-32 text-gray-900 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:outline-none"
+            placeholder="Tanya pakai bahasa gaul, misal: 'Apa huruf kanjinya air?'"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+          />
+          <button
+            type="submit"
+            disabled={loading}
+            className="absolute right-2 top-2 bottom-2 bg-blue-600 text-white px-6 rounded-md hover:bg-blue-700 disabled:bg-blue-300 transition-colors"
           >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+            {loading ? "Mikir..." : "Cari"}
+          </button>
+        </form>
+
+        {/* Result Container */}
+        {result && (
+          <div className="bg-white p-6 rounded-lg shadow-sm border border-gray-200">
+            {result.error ? (
+              <p className="text-red-500">{result.error}</p>
+            ) : (
+              <div className="space-y-4">
+                {/* Bagian ini bakal nampilin hasil racikan AI nanti */}
+                <h3 className="text-lg font-semibold text-gray-800">Jawaban Sistem:</h3>
+                <p className="text-gray-700 whitespace-pre-wrap">{result.answer}</p>
+                
+                {/* Debug Info (Buat ditunjukkin ke dosen) */}
+                <div className="mt-4 p-4 bg-gray-100 rounded text-sm text-gray-600 font-mono overflow-x-auto">
+                  <p className="font-bold mb-2">Sparql Query Executed:</p>
+                  <pre>{result.sparql}</pre>
+                </div>
+              </div>
+            )}
+          </div>
+        )}
+
+      </div>
+    </main>
   );
 }
