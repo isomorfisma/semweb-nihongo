@@ -1,36 +1,143 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Nihongo GraphRAG
 
-## Getting Started
+Nihongo GraphRAG adalah aplikasi pencarian semantik kosakata bahasa Jepang berbasis Next.js, Apache Jena Fuseki, RDF/Turtle, dan LLM. Aplikasi menerima pertanyaan pengguna, membuat query SPARQL, mengambil data dari Knowledge Graph, lalu merangkai jawaban natural dalam bahasa Indonesia.
 
-First, run the development server:
+## Panduan Instalasi
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+### 1. Prasyarat
+
+Pastikan perangkat sudah memiliki:
+
+- Node.js 20 atau lebih baru
+- npm
+- Java JDK
+- Apache Jena Fuseki
+- File dataset RDF/Turtle, misalnya `dataset.ttl`
+- API key Gemini pada `GEMINI_API_KEY`
+- Opsional: API key OpenAI pada `OPENAI_API_KEY` sebagai fallback jika Gemini sedang penuh
+
+```
+git clone https://github.com/isomorfisma/semweb-nihongo
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 2. Instal dependency Next.js
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Learn More
+Jalankan dari folder proyek:
 
-To learn more about Next.js, take a look at the following resources:
+```powershell
+npm install
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 3. Siapkan environment
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Buat atau isi file `.env`:
 
-## Deploy on Vercel
+```env
+GEMINI_API_KEY=isi_api_key_gemini
+OPENAI_API_KEY=isi_api_key_openai_opsional
+FUSEKI_QUERY_ENDPOINT=http://localhost:3030/nihongo/query
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+`FUSEKI_QUERY_ENDPOINT` boleh tidak diisi karena aplikasi sudah memakai nilai default `http://localhost:3030/nihongo/query`.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### 4. Jalankan Apache Jena Fuseki
+
+Jalankan Fuseki di port `3030`, lalu buat dataset bernama:
+
+```txt
+nihongo
+```
+
+Upload file `dataset.ttl` ke dataset tersebut melalui Fuseki UI:
+
+```txt
+http://localhost:3030
+```
+
+Endpoint query yang dipakai aplikasi:
+
+```txt
+http://localhost:3030/nihongo/query
+```
+
+Untuk cek koneksi Fuseki dari PowerShell:
+
+```powershell
+$query = "ASK { ?s ?p ?o }"
+
+Invoke-RestMethod `
+  -Uri 'http://localhost:3030/nihongo/query' `
+  -Method Post `
+  -ContentType 'application/sparql-query' `
+  -Headers @{ Accept = 'application/sparql-results+json' } `
+  -Body $query
+```
+
+Jika hasilnya `true`, dataset sudah bisa diakses.
+
+### 5. Jalankan aplikasi
+
+```powershell
+npm run dev
+```
+
+Buka aplikasi di browser:
+
+```txt
+http://localhost:3000
+```
+
+## Panduan Pengguna
+
+1. Pastikan Fuseki aktif dan dataset `nihongo` sudah berisi data.
+2. Pastikan `.env` memiliki `GEMINI_API_KEY`.
+3. Jalankan Next.js dengan `npm run dev`.
+4. Buka `http://localhost:3000`.
+5. Ketik pertanyaan pada kolom pencarian, misalnya:
+
+```txt
+Apa bahasa Jepang untuk uang?
+```
+
+Contoh lain:
+
+```txt
+Kanji dan hiragana untuk air apa?
+Bagaimana cara menulis makan dalam bahasa Jepang?
+Apa kanji dari bulan?
+```
+
+Aplikasi akan menampilkan:
+
+- Jawaban natural dari LLM
+- Kanji
+- Hiragana
+- Romaji
+- Arti
+- Trace log query SPARQL
+
+Jika data tidak ada di Knowledge Graph, aplikasi akan menampilkan pesan bahwa data tidak ditemukan.
+
+## Contoh Hasil
+
+<div align="left">
+  <img height="500" src="./public/images/hasil.png"  />
+</div>
+
+## Script Proyek
+
+```powershell
+npm run dev
+npm run build
+npm run start
+npm run lint
+```
+
+## Struktur Penting
+
+- `app/page.tsx`: tampilan utama aplikasi
+- `app/api/search/route.ts`: API untuk membuat SPARQL, query ke Fuseki, dan membuat jawaban natural
+- `.env`: konfigurasi API key dan endpoint Fuseki
+- `dataset.ttl`: dataset RDF/Turtle yang di-upload ke Fuseki

@@ -1,0 +1,24 @@
+# Runtime requirements for Nihongo GraphRAG
+# This project is a Next.js application, not a Python project.
+
+Node.js >= 20
+npm >= 10
+Java JDK >= 17
+Apache Jena Fuseki >= 4
+
+# Application services
+Fuseki server: http://localhost:3030
+Fuseki dataset: /nihongo
+SPARQL endpoint: http://localhost:3030/nihongo/query
+
+# Environment variables
+GEMINI_API_KEY=required
+OPENAI_API_KEY=optional fallback
+FUSEKI_QUERY_ENDPOINT=optional, default http://localhost:3030/nihongo/query
+
+# Main npm dependencies are managed in package.json
+next==16.2.6
+react==19.2.4
+react-dom==19.2.4
+@google/generative-ai==0.24.1
+openai==6.38.0

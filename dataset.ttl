@@ -1,0 +1,1156 @@
+@prefix lex: <http://semantik.unpad.ac.id/nihongo#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/2.0/lexinfo#> .
+
+
+# Kata Target: money
+lex:konsep_1001820 a lex:KonsepMakna ;
+    lex:hasTranslation "money"@en ;
+    lex:partOfSpeech "n" .
+
+lex:kanji_1001820 a lex:TeksAksara ;
+    rdf:value "お金"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1001820 a lex:TeksAksara ;
+    rdf:value "おかね"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1001820 a lex:Transliterasi ;
+    rdf:value "okane"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1001820 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1001820 ;
+    lex:mengandungAksaraKanji lex:kanji_1001820 ;
+    lex:mengandungAksaraKana lex:kana_1001820 ;
+    lex:hasTransliteration lex:romaji_1001820 .
+
+# Kata Target: drink
+lex:konsep_1169870 a lex:KonsepMakna ;
+    lex:hasTranslation "drink"@en ;
+    lex:partOfSpeech "v5m" .
+
+lex:kanji_1169870 a lex:TeksAksara ;
+    rdf:value "飲む"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1169870 a lex:TeksAksara ;
+    rdf:value "のむ"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1169870 a lex:Transliterasi ;
+    rdf:value "nomu"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1169870 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1169870 ;
+    lex:mengandungAksaraKanji lex:kanji_1169870 ;
+    lex:mengandungAksaraKana lex:kana_1169870 ;
+    lex:hasTransliteration lex:romaji_1169870 .
+
+# Kata Target: swim
+lex:konsep_1174340 a lex:KonsepMakna ;
+    lex:hasTranslation "swim"@en ;
+    lex:partOfSpeech "v5g" .
+
+lex:kanji_1174340 a lex:TeksAksara ;
+    rdf:value "泳ぐ"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1174340 a lex:TeksAksara ;
+    rdf:value "およぐ"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1174340 a lex:Transliterasi ;
+    rdf:value "oyogu"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1174340 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1174340 ;
+    lex:mengandungAksaraKanji lex:kanji_1174340 ;
+    lex:mengandungAksaraKana lex:kana_1174340 ;
+    lex:hasTransliteration lex:romaji_1174340 .
+
+# Kata Target: house
+lex:konsep_1191730 a lex:KonsepMakna ;
+    lex:hasTranslation "house"@en ;
+    lex:partOfSpeech "n" .
+
+lex:kanji_1191730 a lex:TeksAksara ;
+    rdf:value "家"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1191730 a lex:TeksAksara ;
+    rdf:value "いえ"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1191730 a lex:Transliterasi ;
+    rdf:value "ie"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1191730 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1191730 ;
+    lex:mengandungAksaraKanji lex:kanji_1191730 ;
+    lex:mengandungAksaraKana lex:kana_1191730 ;
+    lex:hasTransliteration lex:romaji_1191730 .
+
+# Kata Target: fire
+lex:konsep_1193610 a lex:KonsepMakna ;
+    lex:hasTranslation "fire"@en ;
+    lex:partOfSpeech "n" .
+
+lex:kanji_1193610 a lex:TeksAksara ;
+    rdf:value "火"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1193610 a lex:TeksAksara ;
+    rdf:value "ひ"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1193610 a lex:Transliterasi ;
+    rdf:value "hi"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1193610 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1193610 ;
+    lex:mengandungAksaraKanji lex:kanji_1193610 ;
+    lex:mengandungAksaraKana lex:kana_1193610 ;
+    lex:hasTransliteration lex:romaji_1193610 .
+
+# Kata Target: school
+lex:konsep_1206730 a lex:KonsepMakna ;
+    lex:hasTranslation "school"@en ;
+    lex:partOfSpeech "n" .
+
+lex:kanji_1206730 a lex:TeksAksara ;
+    rdf:value "学校"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1206730 a lex:TeksAksara ;
+    rdf:value "がっこう"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1206730 a lex:Transliterasi ;
+    rdf:value "gakkou"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1206730 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1206730 ;
+    lex:mengandungAksaraKanji lex:kanji_1206730 ;
+    lex:mengandungAksaraKana lex:kana_1206730 ;
+    lex:hasTransliteration lex:romaji_1206730 .
+
+# Kata Target: return
+lex:konsep_1221270 a lex:KonsepMakna ;
+    lex:hasTranslation "return"@en ;
+    lex:partOfSpeech "v5r" .
+
+lex:kanji_1221270 a lex:TeksAksara ;
+    rdf:value "帰る"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1221270 a lex:TeksAksara ;
+    rdf:value "かえる"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1221270 a lex:Transliterasi ;
+    rdf:value "kaeru"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1221270 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1221270 ;
+    lex:mengandungAksaraKanji lex:kanji_1221270 ;
+    lex:mengandungAksaraKana lex:kana_1221270 ;
+    lex:hasTransliteration lex:romaji_1221270 .
+
+# Kata Target: moon
+lex:konsep_1255430 a lex:KonsepMakna ;
+    lex:hasTranslation "moon"@en ;
+    lex:partOfSpeech "n" .
+
+lex:kanji_1255430 a lex:TeksAksara ;
+    rdf:value "月"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1255430 a lex:TeksAksara ;
+    rdf:value "つき"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1255430 a lex:Transliterasi ;
+    rdf:value "tsuki"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1255430 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1255430 ;
+    lex:mengandungAksaraKanji lex:kanji_1255430 ;
+    lex:mengandungAksaraKana lex:kana_1255430 ;
+    lex:hasTransliteration lex:romaji_1255430 .
+
+# Kata Target: dog
+lex:konsep_1258330 a lex:KonsepMakna ;
+    lex:hasTranslation "dog"@en ;
+    lex:partOfSpeech "n" .
+
+lex:kanji_1258330 a lex:TeksAksara ;
+    rdf:value "犬"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1258330 a lex:TeksAksara ;
+    rdf:value "いぬ"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1258330 a lex:Transliterasi ;
+    rdf:value "inu"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1258330 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1258330 ;
+    lex:mengandungAksaraKanji lex:kanji_1258330 ;
+    lex:mengandungAksaraKana lex:kana_1258330 ;
+    lex:hasTransliteration lex:romaji_1258330 .
+
+# Kata Target: see
+lex:konsep_1259290 a lex:KonsepMakna ;
+    lex:hasTranslation "see"@en ;
+    lex:partOfSpeech "v1" .
+
+lex:kanji_1259290 a lex:TeksAksara ;
+    rdf:value "見る"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1259290 a lex:TeksAksara ;
+    rdf:value "みる"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1259290 a lex:Transliterasi ;
+    rdf:value "miru"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1259290 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1259290 ;
+    lex:mengandungAksaraKanji lex:kanji_1259290 ;
+    lex:mengandungAksaraKana lex:kana_1259290 ;
+    lex:hasTransliteration lex:romaji_1259290 .
+
+# Kata Target: sit
+lex:konsep_1291800 a lex:KonsepMakna ;
+    lex:hasTranslation "sit"@en ;
+    lex:partOfSpeech "v5r" .
+
+lex:kanji_1291800 a lex:TeksAksara ;
+    rdf:value "座る"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1291800 a lex:TeksAksara ;
+    rdf:value "すわる"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1291800 a lex:Transliterasi ;
+    rdf:value "suwaru"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1291800 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1291800 ;
+    lex:mengandungAksaraKanji lex:kanji_1291800 ;
+    lex:mengandungAksaraKana lex:kana_1291800 ;
+    lex:hasTransliteration lex:romaji_1291800 .
+
+# Kata Target: mountain
+lex:konsep_1302680 a lex:KonsepMakna ;
+    lex:hasTranslation "mountain"@en ;
+    lex:partOfSpeech "n" .
+
+lex:kanji_1302680 a lex:TeksAksara ;
+    rdf:value "山"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1302680 a lex:TeksAksara ;
+    rdf:value "やま"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1302680 a lex:Transliterasi ;
+    rdf:value "yama"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1302680 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1302680 ;
+    lex:mengandungAksaraKanji lex:kanji_1302680 ;
+    lex:mengandungAksaraKana lex:kana_1302680 ;
+    lex:hasTransliteration lex:romaji_1302680 .
+
+# Kata Target: child
+lex:konsep_1307850 a lex:KonsepMakna ;
+    lex:hasTranslation "child"@en ;
+    lex:partOfSpeech "n" .
+
+lex:kanji_1307850 a lex:TeksAksara ;
+    rdf:value "子供"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1307850 a lex:TeksAksara ;
+    rdf:value "こども"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1307850 a lex:Transliterasi ;
+    rdf:value "kodomo"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1307850 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1307850 ;
+    lex:mengandungAksaraKanji lex:kanji_1307850 ;
+    lex:mengandungAksaraKana lex:kana_1307850 ;
+    lex:hasTransliteration lex:romaji_1307850 .
+
+# Kata Target: time
+lex:konsep_1315920 a lex:KonsepMakna ;
+    lex:hasTranslation "time"@en ;
+    lex:partOfSpeech "n" .
+
+lex:kanji_1315920 a lex:TeksAksara ;
+    rdf:value "時間"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1315920 a lex:TeksAksara ;
+    rdf:value "じかん"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1315920 a lex:Transliterasi ;
+    rdf:value "jikan"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1315920 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1315920 ;
+    lex:mengandungAksaraKanji lex:kanji_1315920 ;
+    lex:mengandungAksaraKana lex:kana_1315920 ;
+    lex:hasTransliteration lex:romaji_1315920 .
+
+# Kata Target: car
+lex:konsep_1323080 a lex:KonsepMakna ;
+    lex:hasTranslation "car"@en ;
+    lex:partOfSpeech "n" .
+
+lex:kanji_1323080 a lex:TeksAksara ;
+    rdf:value "車"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1323080 a lex:TeksAksara ;
+    rdf:value "くるま"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1323080 a lex:Transliterasi ;
+    rdf:value "kuruma"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1323080 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1323080 ;
+    lex:mengandungAksaraKanji lex:kanji_1323080 ;
+    lex:mengandungAksaraKana lex:kana_1323080 ;
+    lex:hasTransliteration lex:romaji_1323080 .
+
+# Kata Target: hand
+lex:konsep_1327190 a lex:KonsepMakna ;
+    lex:hasTranslation "hand"@en ;
+    lex:partOfSpeech "n" .
+
+lex:kanji_1327190 a lex:TeksAksara ;
+    rdf:value "手"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1327190 a lex:TeksAksara ;
+    rdf:value "て"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1327190 a lex:Transliterasi ;
+    rdf:value "te"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1327190 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1327190 ;
+    lex:mengandungAksaraKanji lex:kanji_1327190 ;
+    lex:mengandungAksaraKana lex:kana_1327190 ;
+    lex:hasTransliteration lex:romaji_1327190 .
+
+# Kata Target: write
+lex:konsep_1343950 a lex:KonsepMakna ;
+    lex:hasTranslation "write"@en ;
+    lex:partOfSpeech "v5k" .
+
+lex:kanji_1343950 a lex:TeksAksara ;
+    rdf:value "書く"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1343950 a lex:TeksAksara ;
+    rdf:value "かく"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1343950 a lex:Transliterasi ;
+    rdf:value "kaku"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1343950 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1343950 ;
+    lex:mengandungAksaraKanji lex:kanji_1343950 ;
+    lex:mengandungAksaraKana lex:kana_1343950 ;
+    lex:hasTransliteration lex:romaji_1343950 .
+
+# Kata Target: eat
+lex:konsep_1358280 a lex:KonsepMakna ;
+    lex:hasTranslation "eat"@en ;
+    lex:partOfSpeech "v1" .
+
+lex:kanji_1358280 a lex:TeksAksara ;
+    rdf:value "食べる"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1358280 a lex:TeksAksara ;
+    rdf:value "たべる"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1358280 a lex:Transliterasi ;
+    rdf:value "taberu"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1358280 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1358280 ;
+    lex:mengandungAksaraKanji lex:kanji_1358280 ;
+    lex:mengandungAksaraKana lex:kana_1358280 ;
+    lex:hasTransliteration lex:romaji_1358280 .
+
+# Kata Target: food
+lex:konsep_1358340 a lex:KonsepMakna ;
+    lex:hasTranslation "food"@en ;
+    lex:partOfSpeech "n" .
+
+lex:kanji_1358340 a lex:TeksAksara ;
+    rdf:value "食べ物"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1358340 a lex:TeksAksara ;
+    rdf:value "たべもの"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1358340 a lex:Transliterasi ;
+    rdf:value "tabemono"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1358340 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1358340 ;
+    lex:mengandungAksaraKanji lex:kanji_1358340 ;
+    lex:mengandungAksaraKana lex:kana_1358340 ;
+    lex:hasTransliteration lex:romaji_1358340 .
+
+# Kata Target: sleep
+lex:konsep_1360010 a lex:KonsepMakna ;
+    lex:hasTranslation "sleep"@en ;
+    lex:partOfSpeech "v1" .
+
+lex:kanji_1360010 a lex:TeksAksara ;
+    rdf:value "寝る"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1360010 a lex:TeksAksara ;
+    rdf:value "ねる"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1360010 a lex:Transliterasi ;
+    rdf:value "neru"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1360010 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1360010 ;
+    lex:mengandungAksaraKanji lex:kanji_1360010 ;
+    lex:mengandungAksaraKana lex:kana_1360010 ;
+    lex:hasTransliteration lex:romaji_1360010 .
+
+# Kata Target: person
+lex:konsep_1366410 a lex:KonsepMakna ;
+    lex:hasTranslation "person"@en ;
+    lex:partOfSpeech "suf" .
+
+lex:kanji_1366410 a lex:TeksAksara ;
+    rdf:value "人"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1366410 a lex:TeksAksara ;
+    rdf:value "じん"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1366410 a lex:Transliterasi ;
+    rdf:value "hito"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1366410 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1366410 ;
+    lex:mengandungAksaraKanji lex:kanji_1366410 ;
+    lex:mengandungAksaraKana lex:kana_1366410 ;
+    lex:hasTransliteration lex:romaji_1366410 .
+
+# Kata Target: water
+lex:konsep_1371260 a lex:KonsepMakna ;
+    lex:hasTranslation "water"@en ;
+    lex:partOfSpeech "n" .
+
+lex:kanji_1371260 a lex:TeksAksara ;
+    rdf:value "水"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1371260 a lex:TeksAksara ;
+    rdf:value "みず"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1371260 a lex:Transliterasi ;
+    rdf:value "mizu"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1371260 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1371260 ;
+    lex:mengandungAksaraKanji lex:kanji_1371260 ;
+    lex:mengandungAksaraKana lex:kana_1371260 ;
+    lex:hasTransliteration lex:romaji_1371260 .
+
+# Kata Target: run
+lex:konsep_1402540 a lex:KonsepMakna ;
+    lex:hasTranslation "run"@en ;
+    lex:partOfSpeech "v5r" .
+
+lex:kanji_1402540 a lex:TeksAksara ;
+    rdf:value "走る"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1402540 a lex:TeksAksara ;
+    rdf:value "はしる"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1402540 a lex:Transliterasi ;
+    rdf:value "hashiru"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1402540 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1402540 ;
+    lex:mengandungAksaraKanji lex:kanji_1402540 ;
+    lex:mengandungAksaraKana lex:kana_1402540 ;
+    lex:hasTransliteration lex:romaji_1402540 .
+
+# Kata Target: foot
+lex:konsep_1404630 a lex:KonsepMakna ;
+    lex:hasTranslation "foot"@en ;
+    lex:partOfSpeech "n" .
+
+lex:kanji_1404630 a lex:TeksAksara ;
+    rdf:value "足"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1404630 a lex:TeksAksara ;
+    rdf:value "あし"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1404630 a lex:Transliterasi ;
+    rdf:value "ashi"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1404630 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1404630 ;
+    lex:mengandungAksaraKanji lex:kanji_1404630 ;
+    lex:mengandungAksaraKana lex:kana_1404630 ;
+    lex:hasTransliteration lex:romaji_1404630 .
+
+# Kata Target: sun
+lex:konsep_1408370 a lex:KonsepMakna ;
+    lex:hasTranslation "sun"@en ;
+    lex:partOfSpeech "n" .
+
+lex:kanji_1408370 a lex:TeksAksara ;
+    rdf:value "太陽"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1408370 a lex:TeksAksara ;
+    rdf:value "たいよう"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1408370 a lex:Transliterasi ;
+    rdf:value "taiyou"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1408370 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1408370 ;
+    lex:mengandungAksaraKanji lex:kanji_1408370 ;
+    lex:mengandungAksaraKana lex:kana_1408370 ;
+    lex:hasTransliteration lex:romaji_1408370 .
+
+# Kata Target: morning
+lex:konsep_1428280 a lex:KonsepMakna ;
+    lex:hasTranslation "morning"@en ;
+    lex:partOfSpeech "n" .
+
+lex:kanji_1428280 a lex:TeksAksara ;
+    rdf:value "朝"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1428280 a lex:TeksAksara ;
+    rdf:value "あさ"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1428280 a lex:Transliterasi ;
+    rdf:value "asa"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1428280 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1428280 ;
+    lex:mengandungAksaraKanji lex:kanji_1428280 ;
+    lex:mengandungAksaraKana lex:kana_1428280 ;
+    lex:hasTransliteration lex:romaji_1428280 .
+
+# Kata Target: bird
+lex:konsep_1430250 a lex:KonsepMakna ;
+    lex:hasTranslation "bird"@en ;
+    lex:partOfSpeech "n" .
+
+lex:kanji_1430250 a lex:TeksAksara ;
+    rdf:value "鳥"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1430250 a lex:TeksAksara ;
+    rdf:value "とり"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1430250 a lex:Transliterasi ;
+    rdf:value "tori"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1430250 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1430250 ;
+    lex:mengandungAksaraKanji lex:kanji_1430250 ;
+    lex:mengandungAksaraKana lex:kana_1430250 ;
+    lex:hasTransliteration lex:romaji_1430250 .
+
+# Kata Target: head
+lex:konsep_1450690 a lex:KonsepMakna ;
+    lex:hasTranslation "head"@en ;
+    lex:partOfSpeech "ctr" .
+
+lex:kanji_1450690 a lex:TeksAksara ;
+    rdf:value "頭"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1450690 a lex:TeksAksara ;
+    rdf:value "とう"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1450690 a lex:Transliterasi ;
+    rdf:value "atama"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1450690 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1450690 ;
+    lex:mengandungAksaraKanji lex:kanji_1450690 ;
+    lex:mengandungAksaraKana lex:kana_1450690 ;
+    lex:hasTransliteration lex:romaji_1450690 .
+
+# Kata Target: read
+lex:konsep_1456360 a lex:KonsepMakna ;
+    lex:hasTranslation "read"@en ;
+    lex:partOfSpeech "v5m" .
+
+lex:kanji_1456360 a lex:TeksAksara ;
+    rdf:value "読む"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1456360 a lex:TeksAksara ;
+    rdf:value "よむ"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1456360 a lex:Transliterasi ;
+    rdf:value "yomu"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1456360 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1456360 ;
+    lex:mengandungAksaraKanji lex:kanji_1456360 ;
+    lex:mengandungAksaraKana lex:kana_1456360 ;
+    lex:hasTransliteration lex:romaji_1456360 .
+
+# Kata Target: meat
+lex:konsep_1463520 a lex:KonsepMakna ;
+    lex:hasTranslation "meat"@en ;
+    lex:partOfSpeech "n" .
+
+lex:kanji_1463520 a lex:TeksAksara ;
+    rdf:value "肉"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1463520 a lex:TeksAksara ;
+    rdf:value "にく"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1463520 a lex:Transliterasi ;
+    rdf:value "niku"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1463520 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1463520 ;
+    lex:mengandungAksaraKanji lex:kanji_1463520 ;
+    lex:mengandungAksaraKana lex:kana_1463520 ;
+    lex:hasTransliteration lex:romaji_1463520 .
+
+# Kata Target: day
+lex:konsep_1463770 a lex:KonsepMakna ;
+    lex:hasTranslation "day"@en ;
+    lex:partOfSpeech "n" .
+
+lex:kanji_1463770 a lex:TeksAksara ;
+    rdf:value "日"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1463770 a lex:TeksAksara ;
+    rdf:value "ひ"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1463770 a lex:Transliterasi ;
+    rdf:value "hi"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1463770 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1463770 ;
+    lex:mengandungAksaraKanji lex:kanji_1463770 ;
+    lex:mengandungAksaraKana lex:kana_1463770 ;
+    lex:hasTransliteration lex:romaji_1463770 .
+
+# Kata Target: cat
+lex:konsep_1467640 a lex:KonsepMakna ;
+    lex:hasTranslation "cat"@en ;
+    lex:partOfSpeech "n" .
+
+lex:kanji_1467640 a lex:TeksAksara ;
+    rdf:value "猫"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1467640 a lex:TeksAksara ;
+    rdf:value "ねこ"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1467640 a lex:Transliterasi ;
+    rdf:value "neko"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1467640 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1467640 ;
+    lex:mengandungAksaraKanji lex:kanji_1467640 ;
+    lex:mengandungAksaraKana lex:kana_1467640 ;
+    lex:hasTransliteration lex:romaji_1467640 .
+
+# Kata Target: buy
+lex:konsep_1473740 a lex:KonsepMakna ;
+    lex:hasTranslation "buy"@en ;
+    lex:partOfSpeech "v5u" .
+
+lex:kanji_1473740 a lex:TeksAksara ;
+    rdf:value "買う"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1473740 a lex:TeksAksara ;
+    rdf:value "かう"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1473740 a lex:Transliterasi ;
+    rdf:value "kau"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1473740 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1473740 ;
+    lex:mengandungAksaraKanji lex:kanji_1473740 ;
+    lex:mengandungAksaraKana lex:kana_1473740 ;
+    lex:hasTransliteration lex:romaji_1473740 .
+
+# Kata Target: sell
+lex:konsep_1473950 a lex:KonsepMakna ;
+    lex:hasTranslation "sell"@en ;
+    lex:partOfSpeech "v5r" .
+
+lex:kanji_1473950 a lex:TeksAksara ;
+    rdf:value "売る"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1473950 a lex:TeksAksara ;
+    rdf:value "うる"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1473950 a lex:Transliterasi ;
+    rdf:value "uru"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1473950 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1473950 ;
+    lex:mengandungAksaraKanji lex:kanji_1473950 ;
+    lex:mengandungAksaraKana lex:kana_1473950 ;
+    lex:hasTransliteration lex:romaji_1473950 .
+
+# Kata Target: father
+lex:konsep_1497610 a lex:KonsepMakna ;
+    lex:hasTranslation "father"@en ;
+    lex:partOfSpeech "n" .
+
+lex:kanji_1497610 a lex:TeksAksara ;
+    rdf:value "父"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1497610 a lex:TeksAksara ;
+    rdf:value "ちち"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1497610 a lex:Transliterasi ;
+    rdf:value "chichi"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1497610 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1497610 ;
+    lex:mengandungAksaraKanji lex:kanji_1497610 ;
+    lex:mengandungAksaraKana lex:kana_1497610 ;
+    lex:hasTransliteration lex:romaji_1497610 .
+
+# Kata Target: walk
+lex:konsep_1514320 a lex:KonsepMakna ;
+    lex:hasTranslation "walk"@en ;
+    lex:partOfSpeech "v5k" .
+
+lex:kanji_1514320 a lex:TeksAksara ;
+    rdf:value "歩く"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1514320 a lex:TeksAksara ;
+    rdf:value "あるく"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1514320 a lex:Transliterasi ;
+    rdf:value "aruku"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1514320 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1514320 ;
+    lex:mengandungAksaraKanji lex:kanji_1514320 ;
+    lex:mengandungAksaraKana lex:kana_1514320 ;
+    lex:hasTransliteration lex:romaji_1514320 .
+
+# Kata Target: mother
+lex:konsep_1514990 a lex:KonsepMakna ;
+    lex:hasTranslation "mother"@en ;
+    lex:partOfSpeech "n" .
+
+lex:kanji_1514990 a lex:TeksAksara ;
+    rdf:value "母"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1514990 a lex:TeksAksara ;
+    rdf:value "はは"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1514990 a lex:Transliterasi ;
+    rdf:value "haha"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1514990 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1514990 ;
+    lex:mengandungAksaraKanji lex:kanji_1514990 ;
+    lex:mengandungAksaraKana lex:kana_1514990 ;
+    lex:hasTransliteration lex:romaji_1514990 .
+
+# Kata Target: book
+lex:konsep_1522150 a lex:KonsepMakna ;
+    lex:hasTranslation "book"@en ;
+    lex:partOfSpeech "n" .
+
+lex:kanji_1522150 a lex:TeksAksara ;
+    rdf:value "本"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1522150 a lex:TeksAksara ;
+    rdf:value "ほん"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1522150 a lex:Transliterasi ;
+    rdf:value "hon"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1522150 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1522150 ;
+    lex:mengandungAksaraKanji lex:kanji_1522150 ;
+    lex:mengandungAksaraKana lex:kana_1522150 ;
+    lex:hasTransliteration lex:romaji_1522150 .
+
+# Kata Target: tree
+lex:konsep_1534520 a lex:KonsepMakna ;
+    lex:hasTranslation "tree"@en ;
+    lex:partOfSpeech "n" .
+
+lex:kanji_1534520 a lex:TeksAksara ;
+    rdf:value "木"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1534520 a lex:TeksAksara ;
+    rdf:value "き"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1534520 a lex:Transliterasi ;
+    rdf:value "ki"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1534520 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1534520 ;
+    lex:mengandungAksaraKanji lex:kanji_1534520 ;
+    lex:mengandungAksaraKana lex:kana_1534520 ;
+    lex:hasTransliteration lex:romaji_1534520 .
+
+# Kata Target: night
+lex:konsep_1536350 a lex:KonsepMakna ;
+    lex:hasTranslation "night"@en ;
+    lex:partOfSpeech "n" .
+
+lex:kanji_1536350 a lex:TeksAksara ;
+    rdf:value "夜"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1536350 a lex:TeksAksara ;
+    rdf:value "よる"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1536350 a lex:Transliterasi ;
+    rdf:value "yoru"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1536350 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1536350 ;
+    lex:mengandungAksaraKanji lex:kanji_1536350 ;
+    lex:mengandungAksaraKana lex:kana_1536350 ;
+    lex:hasTransliteration lex:romaji_1536350 .
+
+# Kata Target: friend
+lex:konsep_1540170 a lex:KonsepMakna ;
+    lex:hasTranslation "friend"@en ;
+    lex:partOfSpeech "n" .
+
+lex:kanji_1540170 a lex:TeksAksara ;
+    rdf:value "友達"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1540170 a lex:TeksAksara ;
+    rdf:value "ともだち"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1540170 a lex:Transliterasi ;
+    rdf:value "tomodachi"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1540170 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1540170 ;
+    lex:mengandungAksaraKanji lex:kanji_1540170 ;
+    lex:mengandungAksaraKana lex:kana_1540170 ;
+    lex:hasTransliteration lex:romaji_1540170 .
+
+# Kata Target: play
+lex:konsep_1542160 a lex:KonsepMakna ;
+    lex:hasTranslation "play"@en ;
+    lex:partOfSpeech "v5b" .
+
+lex:kanji_1542160 a lex:TeksAksara ;
+    rdf:value "遊ぶ"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1542160 a lex:TeksAksara ;
+    rdf:value "あそぶ"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1542160 a lex:Transliterasi ;
+    rdf:value "asobu"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1542160 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1542160 ;
+    lex:mengandungAksaraKanji lex:kanji_1542160 ;
+    lex:mengandungAksaraKana lex:kana_1542160 ;
+    lex:hasTransliteration lex:romaji_1542160 .
+
+# Kata Target: evening
+lex:konsep_1542790 a lex:KonsepMakna ;
+    lex:hasTranslation "evening"@en ;
+    lex:partOfSpeech "n" .
+
+lex:kanji_1542790 a lex:TeksAksara ;
+    rdf:value "夕方"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1542790 a lex:TeksAksara ;
+    rdf:value "ゆうがた"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1542790 a lex:Transliterasi ;
+    rdf:value "yuugata"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1542790 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1542790 ;
+    lex:mengandungAksaraKanji lex:kanji_1542790 ;
+    lex:mengandungAksaraKana lex:kana_1542790 ;
+    lex:hasTransliteration lex:romaji_1542790 .
+
+# Kata Target: come
+lex:konsep_1547720 a lex:KonsepMakna ;
+    lex:hasTranslation "come"@en ;
+    lex:partOfSpeech "vk" .
+
+lex:kanji_1547720 a lex:TeksAksara ;
+    rdf:value "来る"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1547720 a lex:TeksAksara ;
+    rdf:value "くる"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1547720 a lex:Transliterasi ;
+    rdf:value "kuru"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1547720 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1547720 ;
+    lex:mengandungAksaraKanji lex:kanji_1547720 ;
+    lex:mengandungAksaraKana lex:kana_1547720 ;
+    lex:hasTransliteration lex:romaji_1547720 .
+
+# Kata Target: speak
+lex:konsep_1562350 a lex:KonsepMakna ;
+    lex:hasTranslation "speak"@en ;
+    lex:partOfSpeech "v5s" .
+
+lex:kanji_1562350 a lex:TeksAksara ;
+    rdf:value "話す"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1562350 a lex:TeksAksara ;
+    rdf:value "はなす"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1562350 a lex:Transliterasi ;
+    rdf:value "hanasu"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1562350 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1562350 ;
+    lex:mengandungAksaraKanji lex:kanji_1562350 ;
+    lex:mengandungAksaraKana lex:kana_1562350 ;
+    lex:hasTransliteration lex:romaji_1562350 .
+
+# Kata Target: fish
+lex:konsep_1578010 a lex:KonsepMakna ;
+    lex:hasTranslation "fish"@en ;
+    lex:partOfSpeech "n" .
+
+lex:kanji_1578010 a lex:TeksAksara ;
+    rdf:value "魚"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1578010 a lex:TeksAksara ;
+    rdf:value "さかな"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1578010 a lex:Transliterasi ;
+    rdf:value "sakana"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1578010 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1578010 ;
+    lex:mengandungAksaraKanji lex:kanji_1578010 ;
+    lex:mengandungAksaraKana lex:kana_1578010 ;
+    lex:hasTransliteration lex:romaji_1578010 .
+
+# Kata Target: go
+lex:konsep_1578850 a lex:KonsepMakna ;
+    lex:hasTranslation "go"@en ;
+    lex:partOfSpeech "v5k-s" .
+
+lex:kanji_1578850 a lex:TeksAksara ;
+    rdf:value "行く"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1578850 a lex:TeksAksara ;
+    rdf:value "いく"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1578850 a lex:Transliterasi ;
+    rdf:value "iku"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1578850 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1578850 ;
+    lex:mengandungAksaraKanji lex:kanji_1578850 ;
+    lex:mengandungAksaraKana lex:kana_1578850 ;
+    lex:hasTransliteration lex:romaji_1578850 .
+
+# Kata Target: hear
+lex:konsep_1591110 a lex:KonsepMakna ;
+    lex:hasTranslation "hear"@en ;
+    lex:partOfSpeech "v5k" .
+
+lex:kanji_1591110 a lex:TeksAksara ;
+    rdf:value "聞く"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1591110 a lex:TeksAksara ;
+    rdf:value "きく"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1591110 a lex:Transliterasi ;
+    rdf:value "kiku"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1591110 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1591110 ;
+    lex:mengandungAksaraKanji lex:kanji_1591110 ;
+    lex:mengandungAksaraKana lex:kana_1591110 ;
+    lex:hasTransliteration lex:romaji_1591110 .
+
+# Kata Target: stand
+lex:konsep_1597040 a lex:KonsepMakna ;
+    lex:hasTranslation "stand"@en ;
+    lex:partOfSpeech "v5t" .
+
+lex:kanji_1597040 a lex:TeksAksara ;
+    rdf:value "立つ"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1597040 a lex:TeksAksara ;
+    rdf:value "たつ"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1597040 a lex:Transliterasi ;
+    rdf:value "tatsu"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1597040 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1597040 ;
+    lex:mengandungAksaraKanji lex:kanji_1597040 ;
+    lex:mengandungAksaraKana lex:kana_1597040 ;
+    lex:hasTransliteration lex:romaji_1597040 .
+
+# Kata Target: eye
+lex:konsep_1604890 a lex:KonsepMakna ;
+    lex:hasTranslation "eye"@en ;
+    lex:partOfSpeech "n" .
+
+lex:kanji_1604890 a lex:TeksAksara ;
+    rdf:value "目"@ja-Hani ;
+    lexinfo:script lex:AksaraKanji .
+
+lex:kana_1604890 a lex:TeksAksara ;
+    rdf:value "め"@ja-Hira ;
+    lexinfo:script lex:AksaraHiragana .
+
+lex:romaji_1604890 a lex:Transliterasi ;
+    rdf:value "me"@ja-Latn ;
+    lex:menggunakanAturan "Hepburn" .
+
+lex:kata_1604890 a lex:KataJepang ;
+    lex:mewakiliKonsep lex:konsep_1604890 ;
+    lex:mengandungAksaraKanji lex:kanji_1604890 ;
+    lex:mengandungAksaraKana lex:kana_1604890 ;
+    lex:hasTransliteration lex:romaji_1604890 .
